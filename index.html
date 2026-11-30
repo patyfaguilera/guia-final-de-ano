@@ -81,6 +81,25 @@
   .card h3 { margin: 0 0 8px; font-size: 17px; font-weight: 800; line-height: 1.3; }
   .card p { margin: 0; font-size: 13.5px; font-style: italic; }
 
+  /* Tabelas */
+  .tabela-calorias {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 18px;
+    font-size: 14px;
+  }
+  .tabela-calorias th,
+  .tabela-calorias td {
+    border: 1px solid #d9c9cc;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .tabela-calorias th {
+    background: #f6f4b5;
+    font-weight: 800;
+  }
+
   /* Detalhe */
   #detalhe { display: none; }
   .voltar {
@@ -315,7 +334,116 @@ const temas = [
       <div class="bloco"><h4>7. Cuidado com a ansiedade no dia seguinte.</h4>
       <p>O álcool pode prejudicar a qualidade do sono e aumentar sintomas de ansiedade, irritabilidade e palpitação no dia seguinte. Se você já percebe essa relação, vale considerar reduzir ou evitar o consumo.</p>
       <p>Se estiver usando medicamentos, confira com seu médico ou farmacêutico se existe interação com álcool.</p></div>
+
+      <div class="bloco">
+        <h4>Redução de danos — bebidas alcoólicas</h4>
+        <p><strong>Cervejas de mercado e suas calorias</strong></p>
+        <table class="tabela-calorias">
+          <thead><tr><th>Bebida</th><th>kcal (330 ml)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Skol Zero Zero</strong></td><td><strong>12 kcal</strong></td></tr>
+            <tr><td><strong>Corona Cero</strong></td><td><strong>53 kcal</strong></td></tr>
+            <tr><td><strong>Michelob Ultra</strong></td><td><strong>86 kcal</strong></td></tr>
+            <tr><td><strong>Amstel Ultra</strong></td><td><strong>86 kcal</strong></td></tr>
+            <tr><td><strong>Heineken Ultimate</strong></td><td><strong>97 kcal</strong></td></tr>
+            <tr><td><strong>Stella Artois Pure Gold</strong></td><td><strong>119 kcal</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="bloco">
+        <h4>Drinks com gin ou vodka — como fazer escolhas inteligentes</h4>
+        <p><strong>Prefira:</strong></p>
+        <ul>
+          <li>Gin tônica zero ou água com gás.</li>
+          <li>Vodka com fruta e tônica zero ou água com gás.</li>
+          <li>Drinks com frutas naturais e adoçante.</li>
+          <li>Drinks de gin ou vodka acompanhados de bebidas zero (tônica, refrigerante ou água com gás).</li>
+        </ul>
+        <p><strong>Evite:</strong></p>
+        <ul>
+          <li>Caipirinhas com açúcar refinado.</li>
+          <li>Drinks com leite condensado, xaropes ou refrigerantes comuns.</li>
+          <li>Piña colada, margaritas e batidas doces (podem ultrapassar 300 kcal por copo).</li>
+        </ul>
+        <p><u><strong>Dica:</strong> substitua o açúcar por adoçante natural (xilitol, stevia) e use frutas cítricas para sabor.</u></p>
+      </div>
+
+      <div class="bloco">
+        <h4>Vinhos com menos calorias por taça (150 ml)</h4>
+        <table class="tabela-calorias">
+          <thead><tr><th>Vinho</th><th>kcal por taça</th><th>Exemplos de marcas</th></tr></thead>
+          <tbody>
+            <tr><td>Vinho Branco Seco</td><td>90–110 kcal</td><td>Sauvignon Blanc da Concha y Toro, Miolo Seleção Branco, Almadén Riesling</td></tr>
+            <tr><td>Vinho Rosé Seco</td><td>95–115 kcal</td><td>Mateus Rosé, Miolo Rosé, Aurora Rosé Seco</td></tr>
+            <tr><td>Vinho Tinto Leve (Pinot Noir)</td><td>100–120 kcal</td><td>Casillero del Diablo Pinot Noir, Miolo Pinot Noir, Cono Sur Bicicleta</td></tr>
+            <tr><td>Vinho Tinto Gamay ou Merlot</td><td>110–125 kcal</td><td>Aurora Merlot, Miolo Gamay, Santa Helena Merlot</td></tr>
+            <tr><td>Vinho Light (baixo teor alcoólico)</td><td>70–90 kcal</td><td>Casillero del Diablo Belight (linha especial com 42% menos calorias)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
       <div class="destaque"><strong>E lembre-se: a melhor forma de reduzir os riscos relacionados ao álcool é não consumir ou reduzir a quantidade.</strong> Você não precisa beber para aproveitar a confraternização!</div>`
+  },
+  {
+    titulo: "Confraternizações de final de ano",
+    resumo: "Como aproveitar happy hours e encontros cuidando da sua alimentação.",
+    html: `
+      <div class="bloco">
+        <p>Final de ano é época de happy hour, confraternizações e encontros com amigos e família. E você não precisa deixar de aproveitar esses momentos para seguir cuidando da sua alimentação!</p>
+      </div>
+
+      <div class="bloco">
+        <h4>1. Não pule refeições para economizar calorias!</h4>
+        <p>Se você vai sair à noite, mantenha sua alimentação normalmente durante o dia. Não deixe de fazer o lanche da tarde pensando que vai comer no happy hour!</p>
+        <p>Ficar muitas horas sem comer pode fazer você chegar ao evento com muito mais fome, dificultando suas escolhas e favorecendo exageros.</p>
+      </div>
+
+      <div class="bloco">
+        <h4>2. Como fazer boas escolhas em bares e happy hours?</h4>
+        <p>Na hora de pedir porções, dê preferência a opções com proteína, que ajudam na saciedade.</p>
+        <p>Algumas boas escolhas:</p>
+        <ul>
+          <li>Carnes em tiras ou grelhadas.</li>
+          <li>Espetinhos de carne ou frango.</li>
+          <li>Bauru.</li>
+          <li>Iscas de frango.</li>
+          <li>Filé acebolado.</li>
+          <li>Porções de carne com acompanhamentos.</li>
+        </ul>
+        <p>Evite deixar as frituras como sua principal escolha. Batata frita, mandioca frita, polenta e salgadinhos podem aparecer, mas tente intercalar com opções que tenham mais proteína.</p>
+      </div>
+
+      <div class="bloco">
+        <h4>3. E se for consumir bebida alcoólica?</h4>
+        <p>Se decidir beber, lembre-se de colocar em prática as orientações de redução de danos!</p>
+        <p>Consulte o card “Vai consumir bebida alcoólica?” para conferir as recomendações e fazer escolhas mais conscientes.</p>
+        <p>Se for beber e comer, tente equilibrar as escolhas ao longo da noite. Não precisa abrir mão da comida para consumir bebida alcoólica.</p>
+      </div>
+
+      <div class="bloco">
+        <h4>4. Se não for beber álcool, o que pedir?</h4>
+        <p>Prefira bebidas com zero ou poucas calorias, como:</p>
+        <ul>
+          <li>Água com gás (pode adicionar limão).</li>
+          <li>Água tônica zero.</li>
+          <li>Refrigerante zero.</li>
+          <li>H2OH!</li>
+          <li>Água natural.</li>
+        </ul>
+        <p>Assim você consegue acompanhar o happy hour sem precisar consumir bebidas alcoólicas ou adicionar muitas calorias líquidas.</p>
+      </div>
+
+      <div class="bloco">
+        <h4>5. Não tente compensar no dia seguinte!</h4>
+        <p>Comeu mais do que o planejado? Tudo bem! Não precisa ficar sem comer, pular refeições ou fazer exercício para compensar.</p>
+        <p>No dia seguinte, simplesmente volte à sua alimentação habitual, respeitando sua fome e saciedade.</p>
+      </div>
+
+      <div class="destaque">
+        <p>O mais importante: você não precisa escolher entre aproveitar sua vida social e cuidar da sua alimentação. O objetivo é aprender a fazer escolhas possíveis, ter equilíbrio e entender que uma confraternização não define seus resultados.</p>
+        <p>Aproveite, divirta-se e não deixe a culpa estragar esses momentos!</p>
+      </div>`
   },
   {
     titulo: "Como evitar passar mal no dia seguinte?",
